@@ -1,0 +1,68 @@
+/* Table Styles */
+.table {
+    color: #ffffff;
+    background-color: #1a1d20;
+}
+
+.table thead {
+    background-color: #2c3034;
+    border-bottom: 2px solid var(--bs-cyan);
+}
+
+.table thead th {
+    color: var(--bs-cyan) !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    padding: 1rem;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.table tbody td {
+    color: #ffffff;
+    padding: 1rem;
+}
+
+/* Order ID column */
+.table tbody td:first-child {
+    color: var(--bs-cyan);
+    font-weight: 600;
+}
+
+/* Amount columns (Total Amount, Payment, Change) */
+.table tbody td:nth-child(3),
+.table tbody td:nth-child(4),
+.table tbody td:nth-child(5) {
+    color: #98FB98;  /* Light green for money values */
+    font-family: var(--bs-font-monospace);
+}
+
+/* Date column */
+.table tbody td:last-child {
+    color: #b0b0b0;
+    font-size: 0.9rem;
+}
+
+/* Hover effect */
+.table tbody tr:hover {
+    background-color: rgba(13, 202, 240, 0.1);
+}
+
+/* Footer total row */
+.table tfoot tr {
+    background-color: rgba(13, 202, 240, 0.1);
+}
+
+.table tfoot td {
+    color: var(--bs-cyan);
+    font-weight: 600;
+    padding: 1rem;
+}
+
+.table tfoot td strong {
+    color: #98FB98;
+}
